@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CONGRATS UNC</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #080d1c;
+    color: white;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffdf32;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.tag {
+    color: #ffdf32;
+    border: 1px solid #ffdf32;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.small {
+    color: #ffdf32;
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(55px, 10vw, 110px);
+    font-weight: 1000;
+    line-height: .9;
+    color: #ffdf32;
+    text-shadow: 5px 5px #e63946;
+}
+
+.subtitle {
+    color: #b9c7e6;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.number {
+    font-size: 100px;
+    font-weight: 1000;
+    color: #e63946;
+    margin: 20px;
+}
+
+button {
+    margin-top: 25px;
+    background: #ffdf32;
+    color: #080d1c;
+    border: none;
+    padding: 17px 30px;
+    border-radius: 10px;
+    font-weight: 900;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+.section {
+    max-width: 850px;
+    margin: auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.card {
+    background: #121e38;
+    border: 1px solid #26385c;
+    padding: 35px;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+
+h2 {
+    color: #ffdf32;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c4d0e8;
+    line-height: 1.7;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.stat {
+    background: #172746;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.stat h3 {
+    color: #ffdf32;
+    font-size: 30px;
+}
+
+.stat p {
+    color: #aabbdc;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.red {
+    color: #ff4655;
+}
+
+footer {
+    padding: 40px;
+    text-align: center;
+    color: #7183a5;
+    font-size: 12px;
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    color: #ffdf32;
+    font-size: 23px;
+    font-weight: bold;
+    animation: pop .5s ease;
+}
+
+@keyframes pop {
+    from { transform: scale(.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@media(max-width: 500px) {
+    .stats { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">UNC INDUSTRIES™</div>
+    <div class="tag">OFFICIAL DOCUMENT</div>
+</header>
+
+<section class="hero">
+    <div class="small">A HISTORIC EVENT HAS OCCURRED</div>
+
+    <h1>CONGRATS<br>UNC.</h1>
+
+    <div class="number">17</div>
+
+    <p class="subtitle">
+        Nigger finally made it to level 17.<br>
+        Somebody get this man a cane. 
+    </p>
+
+    <button onclick="reveal()">
+        CLAIM YOUR UNC CERTIFICATE →
+    </button>
+
+    <div id="surprise">
+        IMAGINEEE: YOU'RE OLD FOO!
+    </div>
+</section>
+
+<section class="section">
+    <h2>THE OFFICIAL REPORT</h2>
+
+    <div class="card">
+        <h2>UNC STATUS: CONFIRMED</h2>
+        <p>
+            After some extensive scientific research,
+            several questionable decisions, and
+            years of pure nonsense, we can officially
+            confirm that this nigger has reached
+            level 17.
+        </p>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>17</h3>
+            <p>YEARS OF EXISTENCE</p>
+        </div>
+
+        <div class="stat">
+            <h3>∞</h3>
+            <p>QUESTIONABLE DECISIONS</p>
+        </div>
+
+        <div class="stat">
+            <h3>100%</h3>
+            <p>UNC ENERGY</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="red">NESS</h3>
+            <p>DA GOAT</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="card">
+        <h2>ONE LAST THING.</h2>
+
+        <p>
+            All jokes aside, you're genuinely one
+            of the best people I know. Thanks for
+            all the memories, bedwars carry, and random
+            caca. Hope you enjoy ur bday cuh
+        </p>
+
+        <br>
+
+        <h2>STAY UNEMPLOYED</h2>
+        <p>— Your favorite human</p>
+    </div>
+</section>
+
+<footer>
+    NIGGERS IN PARIS™ © 2026<br>
+    ALL RIGHTS RESERVED. NO REFUNDS.
+</footer>
+
+<script>
+function reveal() {
+    document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
